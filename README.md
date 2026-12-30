@@ -2,9 +2,10 @@
 
 A UI redesign of the **Strike** learning platform (DSA, web development, system design, DevOps, security and Generative AI courses), built for a hackathon. The challenge was to redesign the interface and match every section and feature of the original platform.
 
-**Live demo:** <add your deployed link>
+**Live demo:** < strikesin.vercel.app/ >
 
-![Screenshot](./docs/screenshot.png)
+![Screenshot](<img width="2870" height="1708" alt="Screenshot 2026-12-31 045914" src="https://github.com/user-attachments/assets/0ca4fc11-b01e-4c0c-96b6-b64d46a22cbf" />
+)
 
 ## Features
 
