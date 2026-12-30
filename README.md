@@ -4,7 +4,7 @@ A UI redesign of the **Strike** learning platform (DSA, web development, system 
 
 **Live demo:** [strike-hackathon.vercel.app](https://strikesin.vercel.app/)
 
-![Screenshot](./docs/screenshot.png)
+![Screenshot](./screenshot.png)
 
 ## Features
 
